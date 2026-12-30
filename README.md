@@ -4,7 +4,7 @@ I enjoy developing retro game modifications, writing about software, and other i
 
 # Links
 
-1. [Twitter](https://twitter.com/dougarcuri)
+1. [X](https://x.com/dougarcuri)
 1. [Medium](https://medium.com/@solidi)
 1. [Dev.to](https://dev.to/solidi)
 
